@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1280px;
+  margin: auto;
+  height: 72px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+button {
+  all: unset;
+  background-color: red;
+  color: white;
+  height: 32px;
+  padding: 6px 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 1280px;
+  margin: auto;
+  height: calc(100vh - 72px);
+}
+
+.hero-content h1 {
+  max-width: 600px;
+  font-size: 40px;
+
+}
+.hero-content p{
+  font-size:10px;
+}
+
+.hero h1 {
+  font-weight: 800;
+  font-size: 108px;
+  line-height: 1;
+}
+
+.hero p {
+  font-weight: 600;
+  margin: 24px 0;
+}
+
+.btn {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 24px;
+}
+
+.btn .second {
+  background-color: transparent;
+  color: grey;
+  border: 1px solid grey;
+}
+
+.available p {
+  margin-bottom: 12px;
+}
+
+.platform-logos {
+  display: flex;
+  gap: 20px;
+}
+
+.heroImage img {
+  width: 500px;
+}

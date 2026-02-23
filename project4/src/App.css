@@ -1,0 +1,397 @@
+/* ================= GLOBAL ================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #000;
+  color: white;
+}
+
+/* ================= AUTH PAGES ================= */
+
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("./assets/img1.jpg") center/cover no-repeat;
+  position: relative;
+}
+
+.auth-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+}
+
+.auth-card {
+  position: relative;
+  z-index: 1;
+  width: 350px;
+  padding: 40px;
+  background: rgba(0,0,0,0.85);
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(255,0,0,0.4);
+  animation: fadeIn 0.8s ease;
+}
+
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Floating Inputs */
+
+.input-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px;
+  background: #222;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 15px;
+}
+
+.input-group label {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  color: #aaa;
+  transition: 0.3s;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label {
+  top: -10px;
+  font-size: 12px;
+  color: red;
+  background: black;
+  padding: 0 5px;
+}
+
+.show-pass {
+  position: absolute;
+  right: 10px;
+  top: 14px;
+  color: red;
+  cursor: pointer;
+}
+
+/* Auth Button */
+
+.auth-btn {
+  width: 100%;
+  padding: 14px;
+  background: red;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-btn:hover {
+  background: darkred;
+  transform: scale(1.05);
+}
+
+.auth-card p {
+  text-align: center;
+  margin-top: 15px;
+  color: #aaa;
+}
+
+.auth-card a {
+  color: red;
+  text-decoration: none;
+}
+
+/* ================= DASHBOARD ================= */
+
+.app {
+  padding: 30px;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #000, #141414);
+}
+
+.app h1 {
+  color: red;
+  margin-bottom: 20px;
+}
+
+/* Search */
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 5px;
+  border: none;
+}
+
+.search-box button {
+  padding: 12px 20px;
+  background: red;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: darkred;
+}
+
+/* Dropdown */
+
+select {
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  border: none;
+}
+
+/* Movie Grid */
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px,1fr));
+  gap: 20px;
+}
+
+/* Movie Card */
+
+.movie-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.movie-card:hover img {
+  transform: scale(1.1);
+}
+
+.movie-info {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(to top, black, transparent);
+}
+
+/* ================= CINEMA PAGE ================= */
+
+.cinema-page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #000, #141414);
+}
+
+.cinema-banner {
+  height: 300px;
+  position: relative;
+  overflow: hidden;
+}
+
+.cinema-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.4);
+}
+
+.banner-overlay {
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+}
+
+.banner-overlay h1 {
+  font-size: 40px;
+}
+
+.banner-overlay p {
+  color: #ccc;
+}
+
+.cinema-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px,1fr));
+  gap: 25px;
+  padding: 30px;
+}
+
+.cinema-card {
+  background: #1a1a1a;
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.cinema-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 25px rgba(255,0,0,0.4);
+}
+
+.book-btn {
+  padding: 10px 20px;
+  border: 1px solid red;
+  background: transparent;
+  color: red;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.book-btn:hover {
+  background: red;
+  color: white;
+}
+
+/* ================= SHOW TIME PAGE ================= */
+
+.showtime-container {
+  min-height: 100vh;
+  padding: 60px 20px;
+  text-align: center;
+  background: linear-gradient(to bottom, #000, #141414);
+}
+
+.showtime-container h1 {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.showtime-container p {
+  color: #ccc;
+  margin-bottom: 5px;
+}
+
+.showtime-container h3 {
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+/* Time Buttons Grid */
+
+.time-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.time-btn {
+  padding: 15px 25px;
+  border: 2px solid red;
+  background: transparent;
+  color: red;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.time-btn:hover {
+  background: red;
+  color: white;
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(255,0,0,0.5);
+}
+
+/* ================= BOOKING SUCCESS PAGE ================= */
+
+.success-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, #000, #141414);
+}
+
+.success-card {
+  background: #141414;
+  padding: 50px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 35px rgba(0,255,0,0.4);
+  animation: fadeIn 0.8s ease;
+  width: 350px;
+}
+
+.success-card h2 {
+  color: limegreen;
+  margin-bottom: 20px;
+}
+
+.success-card p {
+  margin: 8px 0;
+  color: #ccc;
+  font-size: 15px;
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px) {
+
+  .auth-card {
+    width: 90%;
+  }
+
+  .movie-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px,1fr));
+  }
+
+  .cinema-banner {
+    height: 200px;
+  }
+
+  .banner-overlay h1 {
+    font-size: 25px;
+  }
+
+  .success-card {
+    width: 90%;
+  }
+}
